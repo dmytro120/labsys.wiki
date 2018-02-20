@@ -1,0 +1,23 @@
+Welcome to the labsys wiki!
+
+* ACListBox
+	* constructor(HTMLElement parentNode)
+	* void setStyle(int style)
+	* void setRearrangeable(bool rearrangeable)
+	* void setItems(Object itemsInfo)
+	* HTMLElement addItem(string id, string name)
+	* void onItemSelected(HTMLElement lgi, bool internalOrigin)
+	* void onItemDragStart(Event evt)
+	* void onItemDragged(Event evt)
+	* void onItemDragEnd(Event evt)
+	* bool selectItemById(string id)
+	* bool selectItemByName(string name)
+	* void selectItem(HTMLElement item)
+	* HTMLElement getItemById(string id)
+	* HTMLElement getItemByName(string name)
+	* HTMLElementCollection getItemsByNameBeginningWith(string nameStart)
+	* HTMLElement getSelectedItem()
+	* HTMLElement | bool getPreviousItem(bool filterVisible)
+	* HTMLElement | bool getNextItem(bool filterVisible)
+	* void removeItemById(string id)
+	* int itemCount()
